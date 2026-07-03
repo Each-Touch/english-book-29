@@ -1,0 +1,591 @@
+{
+  "passageNumber": 29,
+  "title": "The Sun, Stars and Moon",
+  "units": [
+    "第一单元 开始",
+    "第二单元 发展",
+    "第三单元 结尾"
+  ],
+  "pages": [
+    {
+      "image": "assets/images/00.png",
+      "en": "The Sun, Stars and Moon",
+      "cn": "第 29 篇",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/01.png",
+      "en": "In the sky, you can see the sun, stars, and the moon.",
+      "cn": "在天空中，你能看到太阳、星星和月亮。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/02.png",
+      "en": "The sun is up during the day.",
+      "cn": "太阳白天在天上。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/03.png",
+      "en": "The sun gives us light and heat.",
+      "cn": "太阳给我们光和热。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/04.png",
+      "en": "Plants need the sun to grow, using its energy like nature’s own factory.",
+      "cn": "植物需要太阳才能生长，它们像使用大自然自己的工厂一样利用太阳的能量。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/05.png",
+      "en": "We can see the stars at night.",
+      "cn": "我们在夜晚能看到星星。",
+      "unit": 1
+    },
+    {
+      "image": "assets/images/06.png",
+      "en": "They give off light and heat, just like the sun.",
+      "cn": "它们像太阳一样发出光和热。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/07.png",
+      "en": "There are more stars than we can count, creating a wonderful concert in the sky.",
+      "cn": "星星多得数不清，在天空中组成了一场奇妙的音乐会。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/08.png",
+      "en": "Some people see shapes in the stars.",
+      "cn": "有些人能在星星中看到形状。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/09.png",
+      "en": "A group of stars that make a shape is called a constellation.",
+      "cn": "一组构成某种形状的星星叫作星座。",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/10.png",
+      "en": "Have you ever seen the Big Dipper?",
+      "cn": "你见过北斗七星吗？",
+      "unit": 2
+    },
+    {
+      "image": "assets/images/11.png",
+      "en": "That is a part of the constellation Ursa Major!",
+      "cn": "它是大熊星座的一部分！",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/12.png",
+      "en": "The moon is out at night.",
+      "cn": "月亮在夜晚出来。",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/13.png",
+      "en": "Sometimes we can still see it during the day!",
+      "cn": "有时白天我们仍然能看到它！",
+      "unit": 3
+    },
+    {
+      "image": "assets/images/14.png",
+      "en": "It does not give off light and heat.",
+      "cn": "它不会发出光和热。",
+      "unit": 3
+    }
+  ],
+  "dictionary": {
+    "a": {
+      "phonetic": "/ə/",
+      "translation": "一个；一"
+    },
+    "and": {
+      "phonetic": "/ænd/",
+      "translation": "和"
+    },
+    "are": {
+      "phonetic": "/ər/",
+      "translation": "是"
+    },
+    "at": {
+      "phonetic": "/æt/",
+      "translation": "在；于"
+    },
+    "big": {
+      "phonetic": "/bɪg/",
+      "translation": "大的"
+    },
+    "called": {
+      "phonetic": "/kɔld/",
+      "translation": "被称为"
+    },
+    "can": {
+      "phonetic": "/kən/",
+      "translation": "能"
+    },
+    "concert": {
+      "phonetic": "/ˈkɑnsərt/",
+      "translation": "音乐会"
+    },
+    "constellation": {
+      "phonetic": "[ˌkɒnstəˈleɪʃn]",
+      "translation": "星座",
+      "cardId": "core-012"
+    },
+    "count": {
+      "phonetic": "[kaʊnt]",
+      "translation": "数数",
+      "cardId": "core-011"
+    },
+    "creating": {
+      "phonetic": "/kriˈeɪtɪŋ/",
+      "translation": "创造"
+    },
+    "day": {
+      "phonetic": "/deɪ/",
+      "translation": "天"
+    },
+    "dipper": {
+      "phonetic": "/ˈdɪpər/",
+      "translation": "杓"
+    },
+    "does": {
+      "phonetic": "/dɪz/",
+      "translation": "做"
+    },
+    "during": {
+      "phonetic": "/ˈdʊrɪŋ/",
+      "translation": "期间"
+    },
+    "energy": {
+      "phonetic": "[ˈenədʒi]",
+      "translation": "能量",
+      "cardId": "core-008"
+    },
+    "ever": {
+      "phonetic": "/ˈɛvər/",
+      "translation": "曾经"
+    },
+    "factory": {
+      "phonetic": "[ˈfæktri]",
+      "translation": "工厂",
+      "cardId": "core-007"
+    },
+    "give": {
+      "phonetic": "[ɡɪv]",
+      "translation": "给；发出",
+      "cardId": "core-004"
+    },
+    "gives": {
+      "phonetic": "/gɪvz/",
+      "translation": "给出"
+    },
+    "group": {
+      "phonetic": "[ɡruːp]",
+      "translation": "组；群",
+      "cardId": "core-010"
+    },
+    "grow": {
+      "phonetic": "/groʊ/",
+      "translation": "生长"
+    },
+    "have": {
+      "phonetic": "/hæv/",
+      "translation": "有"
+    },
+    "heat": {
+      "phonetic": "[hiːt]",
+      "translation": "热；加热",
+      "cardId": "core-006"
+    },
+    "in": {
+      "phonetic": "/ɪn/",
+      "translation": "在……里"
+    },
+    "is": {
+      "phonetic": "/ɪz/",
+      "translation": "是"
+    },
+    "it": {
+      "phonetic": "/ɪt/",
+      "translation": "它"
+    },
+    "its": {
+      "phonetic": "/ɪts/",
+      "translation": "它的；它是"
+    },
+    "just": {
+      "phonetic": "/ʤɪst/",
+      "translation": "只是"
+    },
+    "light": {
+      "phonetic": "[laɪt]",
+      "translation": "光；轻的",
+      "cardId": "core-005"
+    },
+    "like": {
+      "phonetic": "/laɪk/",
+      "translation": "喜欢"
+    },
+    "major": {
+      "phonetic": "/ˈmeɪʤər/",
+      "translation": "主要的"
+    },
+    "make": {
+      "phonetic": "/meɪk/",
+      "translation": "制作"
+    },
+    "moon": {
+      "phonetic": "[muːn]",
+      "translation": "月亮",
+      "cardId": "core-003"
+    },
+    "more": {
+      "phonetic": "/mɔr/",
+      "translation": "更多的"
+    },
+    "natures": {
+      "phonetic": "/ˈneɪʧərz/",
+      "translation": "性质"
+    },
+    "need": {
+      "phonetic": "/nid/",
+      "translation": "需要"
+    },
+    "night": {
+      "phonetic": "/naɪt/",
+      "translation": "夜晚"
+    },
+    "not": {
+      "phonetic": "/nɑt/",
+      "translation": "不是"
+    },
+    "of": {
+      "phonetic": "/əv/",
+      "translation": "……的"
+    },
+    "off": {
+      "phonetic": "/ɔf/",
+      "translation": "离开"
+    },
+    "out": {
+      "phonetic": "/aʊt/",
+      "translation": "出去"
+    },
+    "own": {
+      "phonetic": "/oʊn/",
+      "translation": "自己的"
+    },
+    "part": {
+      "phonetic": "/pɑrt/",
+      "translation": "部分"
+    },
+    "people": {
+      "phonetic": "/ˈpipəl/",
+      "translation": "人们"
+    },
+    "plants": {
+      "phonetic": "/plænts/",
+      "translation": "植物"
+    },
+    "see": {
+      "phonetic": "/si/",
+      "translation": "看"
+    },
+    "seen": {
+      "phonetic": "/sin/",
+      "translation": "见过"
+    },
+    "shape": {
+      "phonetic": "[ʃeɪp]",
+      "translation": "形状",
+      "cardId": "core-009"
+    },
+    "shapes": {
+      "phonetic": "/ʃeɪps/",
+      "translation": "形状"
+    },
+    "sky": {
+      "phonetic": "/skaɪ/",
+      "translation": "天空"
+    },
+    "some": {
+      "phonetic": "/səm/",
+      "translation": "一些"
+    },
+    "sometimes": {
+      "phonetic": "/ˈsəmˌtaɪmz/",
+      "translation": "有时"
+    },
+    "star": {
+      "phonetic": "[stɑː(r)]",
+      "translation": "星星；明星",
+      "cardId": "core-002"
+    },
+    "stars": {
+      "phonetic": "/stɑrz/",
+      "translation": "星星"
+    },
+    "still": {
+      "phonetic": "/stɪl/",
+      "translation": "仍然"
+    },
+    "sun": {
+      "phonetic": "[sʌn]",
+      "translation": "太阳",
+      "cardId": "core-001"
+    },
+    "than": {
+      "phonetic": "/ðən/",
+      "translation": "比"
+    },
+    "that": {
+      "phonetic": "/ðət/",
+      "translation": "那"
+    },
+    "the": {
+      "phonetic": "/ðə/",
+      "translation": "这个；那个"
+    },
+    "there": {
+      "phonetic": "/ðer/",
+      "translation": "那里；有"
+    },
+    "they": {
+      "phonetic": "/ðeɪ/",
+      "translation": "他们；它们"
+    },
+    "to": {
+      "phonetic": "/tuː/",
+      "translation": "到；向"
+    },
+    "up": {
+      "phonetic": "/əp/",
+      "translation": "向上"
+    },
+    "ursa": {
+      "phonetic": "/ˈərsə/",
+      "translation": "乌尔萨"
+    },
+    "us": {
+      "phonetic": "/ˈjuˈɛs/",
+      "translation": "我们"
+    },
+    "using": {
+      "phonetic": "/ˈjuzɪŋ/",
+      "translation": "使用"
+    },
+    "we": {
+      "phonetic": "/wiː/",
+      "translation": "我们"
+    },
+    "wonderful": {
+      "phonetic": "/ˈwəndərfəl/",
+      "translation": "精彩的"
+    },
+    "you": {
+      "phonetic": "/juː/",
+      "translation": "你；你们"
+    }
+  },
+  "coreCards": [
+    {
+      "id": "core-001",
+      "word": "sun",
+      "speak": "sun",
+      "phonetic": "[sʌn]",
+      "meaning": "太阳",
+      "memory": "sun → 太阳",
+      "match": "sun",
+      "example": "In the sky, you can see the sun, stars, and the moon. 在天空中，你能看到太阳、星星和月亮。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-002",
+      "word": "star",
+      "speak": "star",
+      "phonetic": "[stɑː(r)]",
+      "meaning": "星星；明星",
+      "memory": "star → 星星；明星",
+      "match": "star",
+      "example": "In the sky, you can see the sun, stars, and the moon. 在天空中，你能看到太阳、星星和月亮。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-003",
+      "word": "moon",
+      "speak": "moon",
+      "phonetic": "[muːn]",
+      "meaning": "月亮",
+      "memory": "moon → 月亮",
+      "match": "moon",
+      "example": "In the sky, you can see the sun, stars, and the moon. 在天空中，你能看到太阳、星星和月亮。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-004",
+      "word": "give",
+      "speak": "give",
+      "phonetic": "[ɡɪv]",
+      "meaning": "给；发出",
+      "memory": "give → 给；发出",
+      "match": "give",
+      "example": "They give off light and heat, just like the sun. 它们像太阳一样发出光和热。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-005",
+      "word": "light",
+      "speak": "light",
+      "phonetic": "[laɪt]",
+      "meaning": "光；轻的",
+      "memory": "light → 光；轻的",
+      "match": "light",
+      "example": "The sun gives us light and heat. 太阳给我们光和热。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-006",
+      "word": "heat",
+      "speak": "heat",
+      "phonetic": "[hiːt]",
+      "meaning": "热；加热",
+      "memory": "heat → 热；加热",
+      "match": "heat",
+      "example": "The sun gives us light and heat. 太阳给我们光和热。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-007",
+      "word": "factory",
+      "speak": "factory",
+      "phonetic": "[ˈfæktri]",
+      "meaning": "工厂",
+      "memory": "factory → 工厂",
+      "match": "factory",
+      "example": "Plants need the sun to grow, using its energy like nature’s own factory. 植物需要太阳才能生长，它们像使用大自然自己的工厂一样利用太阳的能量。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-008",
+      "word": "energy",
+      "speak": "energy",
+      "phonetic": "[ˈenədʒi]",
+      "meaning": "能量",
+      "memory": "energy → 能量",
+      "match": "energy",
+      "example": "Plants need the sun to grow, using its energy like nature’s own factory. 植物需要太阳才能生长，它们像使用大自然自己的工厂一样利用太阳的能量。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-009",
+      "word": "shape",
+      "speak": "shape",
+      "phonetic": "[ʃeɪp]",
+      "meaning": "形状",
+      "memory": "shape → 形状",
+      "match": "shape",
+      "example": "A group of stars that make a shape is called a constellation. 一组构成某种形状的星星叫作星座。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-010",
+      "word": "group",
+      "speak": "group",
+      "phonetic": "[ɡruːp]",
+      "meaning": "组；群",
+      "memory": "group → 组；群",
+      "match": "group",
+      "example": "A group of stars that make a shape is called a constellation. 一组构成某种形状的星星叫作星座。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-011",
+      "word": "count",
+      "speak": "count",
+      "phonetic": "[kaʊnt]",
+      "meaning": "数数",
+      "memory": "count → 数数",
+      "match": "count",
+      "example": "There are more stars than we can count, creating a wonderful concert in the sky. 星星多得数不清，在天空中组成了一场奇妙的音乐会。",
+      "note": "先听发音，再跟着句子读一遍。"
+    },
+    {
+      "id": "core-012",
+      "word": "constellation",
+      "speak": "constellation",
+      "phonetic": "[ˌkɒnstəˈleɪʃn]",
+      "meaning": "星座",
+      "memory": "constellation → 星座",
+      "match": "constellation",
+      "example": "A group of stars that make a shape is called a constellation. 一组构成某种形状的星星叫作星座。",
+      "note": "先听发音，再跟着句子读一遍。"
+    }
+  ],
+  "coreWords": [
+    {
+      "word": "sun",
+      "phonetic": "[sʌn]",
+      "meaning": "太阳"
+    },
+    {
+      "word": "star",
+      "phonetic": "[stɑː(r)]",
+      "meaning": "星星；明星"
+    },
+    {
+      "word": "moon",
+      "phonetic": "[muːn]",
+      "meaning": "月亮"
+    },
+    {
+      "word": "give",
+      "phonetic": "[ɡɪv]",
+      "meaning": "给；发出"
+    },
+    {
+      "word": "light",
+      "phonetic": "[laɪt]",
+      "meaning": "光；轻的"
+    },
+    {
+      "word": "heat",
+      "phonetic": "[hiːt]",
+      "meaning": "热；加热"
+    },
+    {
+      "word": "factory",
+      "phonetic": "[ˈfæktri]",
+      "meaning": "工厂"
+    },
+    {
+      "word": "energy",
+      "phonetic": "[ˈenədʒi]",
+      "meaning": "能量"
+    },
+    {
+      "word": "shape",
+      "phonetic": "[ʃeɪp]",
+      "meaning": "形状"
+    },
+    {
+      "word": "group",
+      "phonetic": "[ɡruːp]",
+      "meaning": "组；群"
+    },
+    {
+      "word": "count",
+      "phonetic": "[kaʊnt]",
+      "meaning": "数数"
+    },
+    {
+      "word": "constellation",
+      "phonetic": "[ˌkɒnstəˈleɪʃn]",
+      "meaning": "星座"
+    }
+  ]
+}
