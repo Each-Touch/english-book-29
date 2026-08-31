@@ -1,84 +1,184 @@
 {
-  "voice": "adult male | teacher clear",
-  "reference": "12-adult-male-teacher-clear.wav",
-  "cfg_value": 1.35,
-  "inference_timesteps": 12,
+  "voice": "温暖自然英式女老师｜IndexTTS2.5 慢速教学",
+  "reference": "/Users/zhaozixu/Applications/IndexTTS-2.5/presets/british_teacher/reference_slow.wav",
+  "cfg_value": 1.6,
+  "inference_timesteps": 10,
   "normalize": false,
   "pages": [
     {
       "page": 0,
       "visible": "The Sun, Stars and Moon",
-      "speech": "The Sun, Stars and Moon"
+      "speech": "The Sun, Stars and Moon",
+      "file": "sentences/page-00.mp3",
+      "duration_seconds": 4.423,
+      "raw_duration_seconds": 2.56,
+      "asr": "The sun, stars and moon.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 1,
       "visible": "In the sky, you can see the sun, stars, and the moon.",
-      "speech": "In the sky, you can see the sun, stars, and the moon."
+      "speech": "In the sky, you can see the sun, stars, and the moon.",
+      "file": "sentences/page-01.mp3",
+      "duration_seconds": 6.92,
+      "raw_duration_seconds": 3.52,
+      "asr": "In the sky, you can see the sun, stars, and the moon.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 2,
       "visible": "The sun is up during the day.",
-      "speech": "The sun is up during the day."
+      "speech": "The sun is up during the day.",
+      "file": "sentences/page-02.mp3",
+      "duration_seconds": 3.947,
+      "raw_duration_seconds": 2.24,
+      "asr": "The sun is up during the day.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 3,
       "visible": "The sun gives us light and heat.",
-      "speech": "The sun gives us light and heat."
+      "speech": "The sun gives us light and heat.",
+      "file": "sentences/page-03.mp3",
+      "duration_seconds": 4.702,
+      "raw_duration_seconds": 2.56,
+      "asr": "The sun gives us light and heat.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 4,
-      "visible": "Plants need the sun to grow, using its energy like nature’s own factory.",
-      "speech": "Plants need the sun to grow, using its energy like nature's own factory."
+      "visible": "Plants need the sun to grow, using its energy like nature's own factory.",
+      "speech": "Plants need the sun to grow, using its energy like nature's own factory.",
+      "file": "sentences/page-04.mp3",
+      "duration_seconds": 7.488,
+      "raw_duration_seconds": 4.8,
+      "asr": "Plants need the sun to grow, using its energy like nature's own factory.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 5,
       "visible": "We can see the stars at night.",
-      "speech": "We can see the stars at night."
+      "speech": "We can see the stars at night.",
+      "file": "sentences/page-05.mp3",
+      "duration_seconds": 4.853,
+      "raw_duration_seconds": 2.24,
+      "asr": "we can see the stars at night.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 6,
       "visible": "They give off light and heat, just like the sun.",
-      "speech": "They give off light and heat, just like the sun."
+      "speech": "They give off light and heat, just like the sun.",
+      "file": "sentences/page-06.mp3",
+      "duration_seconds": 5.317,
+      "raw_duration_seconds": 3.2,
+      "asr": "They give off light and heat, just like the sun.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 7,
       "visible": "There are more stars than we can count, creating a wonderful concert in the sky.",
-      "speech": "There are more stars than we can count, creating a wonderful concert in the sky."
+      "speech": "There are more stars than we can count, creating a wonderful concert in the sky.",
+      "file": "sentences/page-07.mp3",
+      "duration_seconds": 7.495,
+      "raw_duration_seconds": 5.12,
+      "asr": "There are more stars than we can count, creating a wonderful concert in the sky.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 8,
       "visible": "Some people see shapes in the stars.",
-      "speech": "Some people see shapes in the stars."
+      "speech": "Some people see shapes in the stars.",
+      "file": "sentences/page-08.mp3",
+      "duration_seconds": 4.946,
+      "raw_duration_seconds": 2.56,
+      "asr": "Some people see shapes in the stars.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 9,
       "visible": "A group of stars that make a shape is called a constellation.",
-      "speech": "A group of stars that make a shape is called a constellation."
+      "speech": "A group of stars that make a shape is called a constellation.",
+      "file": "sentences/page-09.mp3",
+      "duration_seconds": 7.674,
+      "raw_duration_seconds": 4.0,
+      "asr": "A group of stars that make a shape is called a constellation.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 10,
       "visible": "Have you ever seen the Big Dipper?",
-      "speech": "Have you ever seen the Big Dipper?"
+      "speech": "Have you ever seen the Big Dipper?",
+      "file": "sentences/page-10.mp3",
+      "duration_seconds": 4.899,
+      "raw_duration_seconds": 2.08,
+      "asr": "Have you ever seen the big dipper?",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 11,
       "visible": "That is a part of the constellation Ursa Major!",
-      "speech": "That is a part of the constellation Ursa Major!"
+      "speech": "That is a part of the constellation Ursa Major!",
+      "file": "sentences/page-11.mp3",
+      "duration_seconds": 5.84,
+      "raw_duration_seconds": 3.04,
+      "asr": "That is a part of the constellation, Ursa Major.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 12,
       "visible": "The moon is out at night.",
-      "speech": "The moon is out at night."
+      "speech": "The moon is out at night.",
+      "file": "sentences/page-12.mp3",
+      "duration_seconds": 3.622,
+      "raw_duration_seconds": 1.92,
+      "asr": "The moon is out at night.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 13,
       "visible": "Sometimes we can still see it during the day!",
-      "speech": "Sometimes we can still see it during the day!"
+      "speech": "Sometimes we can still see it during the day!",
+      "file": "sentences/page-13.mp3",
+      "duration_seconds": 5.503,
+      "raw_duration_seconds": 2.88,
+      "asr": "Sometimes we can still see it during the day.",
+      "asr_exact": true,
+      "needs_manual_review": false
     },
     {
       "page": 14,
       "visible": "It does not give off light and heat.",
-      "speech": "It does not give off light and heat."
+      "speech": "It does not give off light and heat.",
+      "file": "sentences/page-14.mp3",
+      "duration_seconds": 5.132,
+      "raw_duration_seconds": 2.4,
+      "asr": "It does not give off light and heat.",
+      "asr_exact": true,
+      "needs_manual_review": false
     }
-  ]
+  ],
+  "model": "IndexTeam/IndexTTS-2.5",
+  "post_atempo": null,
+  "method": "fixed British reference cloned sentence by sentence with IndexTTS2.5; native 1.18 duration factor; strict local ASR; capped Rubber Band R3 alignment; two-pass loudness normalization",
+  "qa": {
+    "sentence_count": 15,
+    "asr_exact_count": 15,
+    "manual_review_pages": [],
+    "all_files_decode": true,
+    "checksums_verified": true
+  }
 }
